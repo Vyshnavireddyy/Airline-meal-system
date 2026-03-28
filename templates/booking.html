@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Meal Booking</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="navbar">
+    <h1>Airline Meal Service</h1>
+    <span>Customer Support</span>
+</div>
+
+<div class="main">
+
+    <div class="left-panel">
+        <h2>Welcome Onboard ✈️</h2>
+        <p>
+            Book your in-flight meal in advance for a comfortable journey.
+            Choose from our premium meals and beverages.
+        </p>
+    </div>
+
+    <div class="right-panel">
+        <div class="card">
+
+            <h2>Book Your Meal</h2>
+
+            <form method="POST" action="/book">
+
+                <input type="hidden" name="airline" value="{{ airline }}">
+                <input type="hidden" name="username" value="admin">
+
+                <label>Flight Number</label>
+                <input type="text" name="flight" placeholder="e.g. AI203" required>
+
+                <label>Check-in ID</label>
+                <input type="text" name="checkin" required>
+
+                <label>Select Meal</label>
+                <select name="meal">
+                    <option>Veg Meal - ₹250</option>
+                    <option>Non-Veg Meal - ₹350</option>
+                    <option>Special Meal - ₹300</option>
+                </select>
+
+                <label>Drinks</label>
+                <select name="drink">
+                    <option>None</option>
+                    <option>Tea - ₹80</option>
+                    <option>Coffee - ₹100</option>
+                    <option>Cold Drink - ₹120</option>
+                </select>
+
+                <label>Delivery Time</label>
+                <input type="time" name="time">
+
+                <button type="submit">Confirm Booking</button>
+
+            </form>
+
+            <div class="help">
+                Need help? Call 1800-123-456 ✈️
+            </div>
+
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

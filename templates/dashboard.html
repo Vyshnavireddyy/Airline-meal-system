@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+<h2>Select Airline</h2>
+
+<form method="POST" action="/dashboard">
+<select name="airline">
+<option>Indigo</option>
+<option>Air India</option>
+<option>SpiceJet</option>
+</select>
+
+<button type="submit">Continue</button>
+</form>
+
+</div>
+</body>
+</html>

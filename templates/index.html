@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Airline Meal System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Airline Meal Selection</h2>
+
+    <form method="POST" action="/submit">
+        <label>Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Flight:</label>
+        <input type="text" name="flight" required>
+
+        <label>Meal:</label>
+        <select name="meal">
+            <option>Veg</option>
+            <option>Non-Veg</option>
+            <option>Special</option>
+        </select>
+
+        <div class="services">
+            <label><input type="checkbox"> Wheelchair</label>
+            <label><input type="checkbox"> Priority Boarding</label>
+        </div>
+
+        <button type="submit">Submit</button>
+    </form>
+</div>
+
+</body>
+</html>

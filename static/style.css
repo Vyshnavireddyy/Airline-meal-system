@@ -1,0 +1,206 @@
+/* ===== RESET ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ===== BODY ===== */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #eef1f5;
+    min-height: 100vh;
+}
+
+/* ===== CENTER LOGIN/SIGNUP ===== */
+.center-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* ===== CARD ===== */
+.card {
+    width: 360px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    text-align: center;
+    animation: fadeIn 0.5s ease-in;
+}
+
+/* ===== HEADINGS ===== */
+h2 {
+    color: #0a3d62;
+    margin-bottom: 20px;
+}
+
+/* ===== INPUTS ===== */
+input, select {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus, select:focus {
+    border-color: #0a3d62;
+    outline: none;
+}
+
+/* ===== BUTTON ===== */
+button {
+    width: 100%;
+    padding: 12px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #082c4a;
+}
+
+/* ===== LINKS ===== */
+a {
+    display: block;
+    margin-top: 10px;
+    color: #0a3d62;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    width: 100%;
+    padding: 15px 30px;
+    background: white;
+    border-bottom: 1px solid #ddd;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    font-size: 18px;
+    color: #0a3d62;
+}
+
+.navbar span {
+    font-size: 13px;
+    color: #777;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.main {
+    display: flex;
+    height: calc(100vh - 60px);
+}
+
+/* ===== LEFT PANEL ===== */
+.left-panel {
+    width: 40%;
+    background: #0a3d62;
+    color: white;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.left-panel h2 {
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.left-panel p {
+    font-size: 14px;
+    opacity: 0.8;
+    line-height: 1.6;
+}
+
+/* ===== RIGHT PANEL ===== */
+.right-panel {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===== BOOKING CARD ===== */
+.card-large {
+    width: 420px;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* ===== LABELS ===== */
+label {
+    font-size: 13px;
+    color: #555;
+}
+
+/* ===== HELPLINE ===== */
+.help {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+    color: #666;
+}
+
+/* ===== SUCCESS PAGE ===== */
+.success {
+    text-align: center;
+    margin-top: 100px;
+}
+
+.success h2 {
+    color: #0a3d62;
+}
+
+.success a {
+    font-weight: bold;
+}
+
+/* ===== ANIMATION ===== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(15px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+    .main {
+        flex-direction: column;
+    }
+
+    .left-panel {
+        width: 100%;
+        text-align: center;
+        padding: 30px;
+    }
+
+    .right-panel {
+        width: 100%;
+    }
+}
